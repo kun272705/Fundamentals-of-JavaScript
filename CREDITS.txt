@@ -1,4 +1,4 @@
 CREDITS
 
-* JavaScript: https://developer.mozilla.org/en-US/docs/Web/JavaScript
+1. JavaScript: https://developer.mozilla.org/en-US/docs/Web/JavaScript
 
