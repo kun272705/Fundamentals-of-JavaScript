@@ -1,4 +1,4 @@
 README
 
-《JavaScript》是一本提綱 JavaScript 編程語言的筆記本。
+《Fundamentals of JavaScript》是一本解釋 JavaScript 編程語言基礎的書。
 
